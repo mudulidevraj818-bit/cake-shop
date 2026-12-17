@@ -1,0 +1,78 @@
+/* Cake catalogue, finder, basket, and review invitation. */
+.menu-tools{max-width:860px;margin:0 auto 26px;display:grid;gap:15px}
+.menu-search{display:flex;align-items:center;gap:11px;padding:0 18px;border:1px solid rgba(255,255,255,.88);border-radius:999px;background:rgba(255,255,255,.7);box-shadow:inset 0 1px 0 #fff,0 10px 30px rgba(36,75,54,.06);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#34734f}
+.menu-search span{font-size:23px;line-height:1}
+.menu-search input{width:100%;min-height:50px;border:0;outline:0;background:transparent;color:#294c38;font:inherit}
+.menu-search input::placeholder{color:#829387}
+.category-filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap}
+.filter-chip{padding:9px 15px;border:1px solid rgba(255,255,255,.86);border-radius:999px;background:rgba(255,255,255,.48);color:#46614e;box-shadow:inset 0 1px 0 #fff;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s}
+.filter-chip:hover{transform:translateY(-2px);background:rgba(255,255,255,.8)}
+.filter-chip.is-active{background:linear-gradient(135deg,#2e7451,#245a43);color:white;box-shadow:0 8px 20px rgba(36,90,67,.2),inset 0 1px 0 rgba(255,255,255,.4)}
+.menu-count{margin:0;text-align:center;color:#66796c;font-size:12px}
+.cake-finder{max-width:920px;margin:30px auto 38px;padding:24px;border:1px solid rgba(255,255,255,.86);border-radius:24px;background:rgba(255,255,255,.55);box-shadow:0 16px 44px rgba(36,75,54,.09),inset 0 1px 0 #fff;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.cake-finder h3{margin:0 0 5px;color:#294c38;font:600 25px 'Playfair Display',serif}
+.finder-intro{margin:0 0 17px;color:#66796c;font-size:13px;line-height:1.6}
+.finder-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;align-items:end;gap:12px}
+.finder-controls label,.custom-fields label{display:grid;gap:7px;color:#46614e;font-size:12px;font-weight:600}
+.finder-controls select,.custom-fields select,.custom-fields input{width:100%;min-height:44px;padding:10px 12px;border:1px solid rgba(255,255,255,.96);border-radius:12px;background:rgba(255,255,255,.84);color:#294c38;font:inherit}
+.finder-controls .btn{min-height:44px;padding:11px 17px;white-space:nowrap}
+.finder-result{margin-top:17px}
+.finder-match{display:flex;align-items:center;gap:15px;padding:15px;border:1px solid rgba(255,255,255,.9);border-radius:18px;background:rgba(248,252,247,.72);animation:finder-arrive .35s ease both}
+.finder-icon{display:grid;place-items:center;flex:0 0 52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#fff0e5,#e7f2e7);font-size:27px}
+.finder-match .eyebrow{margin:0;font-size:9px}.finder-match h4{margin:3px 0;color:#294c38;font:600 20px 'Playfair Display',serif}.finder-match p:not(.eyebrow){margin:0;color:#66796c;font-size:12px;line-height:1.5}
+.finder-match .finder-add{margin-left:auto;flex:0 0 auto}
+@keyframes finder-arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.cards{align-items:stretch}
+.cake-card{display:flex;flex-direction:column;animation:card-arrive .55s both}
+.cake-card:nth-child(3n + 2){animation-delay:.06s}.cake-card:nth-child(3n){animation-delay:.12s}
+@keyframes card-arrive{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.cake-card-art{position:relative;overflow:hidden;aspect-ratio:1.42;background:linear-gradient(135deg,#eaf4eb,#fae9e0 52%,#f9f1df)}
+.cake-card-art>img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.25,1)}
+.cake-card:hover .cake-card-art>img{transform:scale(1.055)}
+.cake-illustration{width:100%;height:100%;display:grid;place-content:center;justify-items:center;gap:10px;background:radial-gradient(circle at 50% 34%,rgba(255,255,255,.95),transparent 25%),radial-gradient(circle at 20% 80%,rgba(239,202,172,.55),transparent 36%),linear-gradient(140deg,#e6f2e6,#f8eae4 56%,#f3ebd3);}
+.cake-illustration span{display:grid;place-items:center;width:100px;height:100px;border:1px solid rgba(255,255,255,.9);border-radius:32px;background:rgba(255,255,255,.57);box-shadow:0 15px 35px rgba(63,83,64,.12),inset 0 1px 0 white;font-size:53px;animation:illustration-float 4s ease-in-out infinite}
+.cake-illustration small{color:#587461;font-size:9px;font-weight:700;letter-spacing:.16em}
+@keyframes illustration-float{50%{transform:translateY(-5px) rotate(2deg)}}
+.cake-tag{position:absolute;top:13px;left:13px;padding:7px 11px;border:1px solid rgba(255,255,255,.86);border-radius:99px;background:rgba(255,255,255,.78);color:#37684a;font-size:10px;font-weight:700;box-shadow:0 5px 15px rgba(34,66,48,.09);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.cake-body{display:flex;flex:1;flex-direction:column;padding-bottom:21px}
+.cake-row{gap:10px;align-items:flex-start}.cake-row h3{max-width:72%;line-height:1.15}
+.price{white-space:nowrap;text-align:right}
+.cake-body>p{min-height:42px}
+.cake-body .availability-note{min-height:0;margin-top:8px;color:#718174;font-size:11px;font-style:italic}
+.choose-cake{align-self:flex-start;margin:15px 20px 0;padding:8px 0;border:0;border-bottom:1px solid rgba(166,64,80,.5);background:transparent;color:#a64050;font-size:12px;font-weight:700;cursor:pointer}
+.choose-cake span{display:inline-block;margin-left:5px;transition:transform .2s}.choose-cake:hover span{transform:translate(3px,-2px)}
+.is-suggestion .cake-card-art{background:transparent}
+.menu-disclaimer{max-width:770px;margin:26px auto 0;padding:15px 18px;border:1px solid rgba(255,255,255,.8);border-radius:16px;background:rgba(255,255,255,.42);color:#66796c;font-size:12px;line-height:1.65;text-align:center}
+.empty-menu{max-width:520px;margin:25px auto;padding:22px;border:1px solid rgba(255,255,255,.8);border-radius:20px;background:rgba(255,255,255,.55);color:#66796c;text-align:center}
+.community{padding:54px 28px;border:1px solid rgba(255,255,255,.82);border-radius:28px;background:linear-gradient(130deg,rgba(255,255,255,.52),rgba(225,239,226,.55));box-shadow:0 20px 54px rgba(36,75,54,.09),inset 0 1px 0 #fff;text-align:center}
+.community h2{margin:10px 0;color:#294c38;font:600 clamp(30px,4vw,42px)/1.15 'Playfair Display',serif}
+.community p{max-width:590px;margin:0 auto 19px;color:#66796c;font-size:14px;line-height:1.75}
+.community .btn{margin:4px}
+.orderform{max-width:820px}
+.orderform .order-builder{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(180px,.9fr) 100px auto;align-items:end;gap:11px;padding:17px;border:1px solid rgba(255,255,255,.55);border-radius:19px;background:rgba(255,255,255,.1)}
+.orderform .order-builder label{min-width:0}
+.orderform .order-builder input,.orderform .order-builder select{min-height:44px;padding:10px 11px;border-radius:11px}
+.order-builder .btn{min-height:44px;padding:10px 15px;white-space:nowrap}
+.orderform .basket{grid-column:1/-1;padding:16px;border:1px solid rgba(255,255,255,.45);border-radius:18px;background:rgba(255,255,255,.1)}
+.basket-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:9px}
+.basket-heading strong{font:600 19px 'Playfair Display',serif}
+.basket-heading button{padding:6px 9px;border:1px solid rgba(255,255,255,.5);border-radius:99px;background:rgba(255,255,255,.12);color:white;font-size:11px;cursor:pointer}
+.cart-empty{margin:0;color:rgba(255,255,255,.77);font-size:12px}
+.cart-item{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:11px 0;border-top:1px solid rgba(255,255,255,.23)}
+.cart-item strong{display:block;font-size:13px}.cart-item small{display:block;margin-top:3px;color:rgba(255,255,255,.75);font-size:11px}
+.cart-item .remove-cake{padding:6px 9px;border:1px solid rgba(255,255,255,.45);border-radius:99px;background:rgba(255,255,255,.12);color:#fff;font-size:10px;cursor:pointer}
+.cart-summary{margin:10px 0 0;color:#f4dda3;font-size:11px;font-weight:600}
+.cart-feedback{grid-column:1/-1;min-height:16px;margin:-4px 0 0;color:#f4dda3;font-size:11px;text-align:center}
+.orderform .custom-fields{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.custom-fields input,.custom-fields select{background:rgba(255,255,255,.88);color:#253d30}
+.custom-fields .wide{grid-column:1/-1}
+.orderform .offer-check{display:flex;grid-column:1/-1;align-items:flex-start;gap:10px;padding:13px 15px;border:1px solid rgba(255,255,255,.46);border-radius:14px;background:rgba(255,255,255,.1);color:rgba(255,255,255,.93);font-size:12px;line-height:1.5}
+.offer-check input{width:17px;height:17px;margin:1px 0 0;flex:0 0 auto;accent-color:#f1dba6}
+.offer-check small{display:block;color:rgba(255,255,255,.73);font-size:10px}
+.order .order-disclaimer{max-width:600px;margin:16px auto 0;color:rgba(255,255,255,.72);font-size:11px;line-height:1.6}
+.orderform button:disabled{opacity:.6;cursor:wait;transform:none}
+.orderform .result{line-height:1.6}
+@media(max-width:900px){.finder-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.finder-controls .btn{justify-self:start}.orderform .order-builder{grid-template-columns:1fr 1fr}.orderform .order-builder .btn{justify-self:start}}
+@media(max-width:760px){.cards{grid-template-columns:1fr}.cake-card-art{aspect-ratio:1.55}.cake-body>p{min-height:0}.cake-finder{padding:19px}.finder-controls{grid-template-columns:1fr}.finder-match{align-items:flex-start;flex-wrap:wrap}.finder-match .finder-add{margin-left:67px}.orderform .order-builder{grid-template-columns:1fr 1fr}.orderform .order-builder label:first-child{grid-column:1/-1}.orderform .order-builder .btn{grid-column:1/-1;justify-self:stretch;justify-content:center}.orderform .custom-fields{grid-template-columns:1fr}.custom-fields .wide{grid-column:auto}.community{padding:40px 20px}}
+@media(max-width:430px){.orderform .order-builder{grid-template-columns:1fr}.orderform .order-builder label:first-child{grid-column:auto}.cart-item{align-items:flex-start}.cake-row h3{max-width:67%}.price{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.cake-card,.cake-illustration span,.finder-match{animation:none!important}.cake-card-art>img,.filter-chip,.choose-cake span{transition:none!important}}
